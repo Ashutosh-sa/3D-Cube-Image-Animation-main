@@ -22,7 +22,9 @@ body {
 .title {
     color: rgb(238, 255, 255);
     text-align: center;
-    text-shadow: /* 0px 1px 0px #999, 0px 2px 0px #888, 0px 3px 0px #777, 0px 4px 0px #666, 0px 5px 0px #555, 0px 6px 0px #444, 0px 7px 0px #333, 0px 8px 7px #001135 */;
+    text-shadow:
+        /* 0px 1px 0px #999, 0px 2px 0px #888, 0px 3px 0px #777, 0px 4px 0px #666, 0px 5px 0px #555, 0px 6px 0px #444, 0px 7px 0px #333, 0px 8px 7px #001135 */
+    ;
     font-size: 2.2rem;
     font-weight: 800;
     letter-spacing: 11px;
@@ -48,7 +50,7 @@ body {
     transform-style: preserve-3d;
 }
 
-/* 旋转立方体 */
+
 @keyframes rotate {
     from {
         transform: rotateX(0deg) rotateY(0deg);
@@ -59,7 +61,7 @@ body {
     }
 }
 
-/* 外层立方体样式 */
+
 .outer-cube .outer-top,
 .outer-cube .outer-bottom,
 .outer-cube .outer-right,
@@ -74,16 +76,19 @@ body {
     border: 1px solid #fff;
     opacity: 0.3;
     transition: all .9s;
-    background-size: cover;  /* Ensures the image covers the full area */
-    background-position: center; /* Centers the image */
+    background-size: cover;
+    /* Ensures the image covers the full area */
+    background-position: center;
+    /* Centers the image */
     background-repeat: no-repeat;
 }
 
 .outer-cube img {
     width: 100%;
     height: 210px;
-    object-fit: cover; /* Ensures the image fills the container without stretching */
-    
+    object-fit: cover;
+    /* Ensures the image fills the container without stretching */
+
 }
 
 
@@ -111,8 +116,8 @@ body {
     transform: rotateY(-90deg) translateZ(100px);
 }
 
-/* 嵌套的内层立方体样式 */
-.inner-cube>div {
+
+.inner-cube > div {
     position: absolute;
     top: 35px;
     left: 35px;
@@ -190,12 +195,12 @@ body {
     color: #191919d7;
 }
 
-    #copy p {
+#copy p {
     color: #fff6f9;
     text-align: center;
     font-weight: 700;
     cursor: pointer;
-    }
+}
 
 
 .cube:hover .outer-left {
